@@ -1,0 +1,25 @@
+.field { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--s-xs); min-width: 0; }
+.label { font-size: var(--fs-label); font-weight: 500; }
+.optional { font-weight: 400; color: var(--c-text-muted); }
+.hint { font-size: var(--fs-caption); color: var(--c-text-muted); }
+.error { display: flex; gap: var(--s-xs); align-items: flex-start; font-size: var(--fs-label); color: var(--c-error); }
+.error svg { flex: none; margin-top: 0.15em; }
+.control {
+  display: flex; align-items: stretch; min-height: 2.75rem; background: var(--c-surface); border: 1px solid var(--c-control-border); border-radius: var(--r-sm);
+  transition: border-color var(--d-fast) var(--ease), box-shadow var(--d-fast) var(--ease);
+}
+.control:hover { border-color: var(--c-text); }
+.control:focus-within { border-color: var(--c-focus); box-shadow: 0 0 0 1px var(--c-focus); }
+.invalid, .invalid:hover { border-color: var(--c-error); box-shadow: 0 0 0 1px var(--c-error); }
+.disabled { background: var(--c-surface-alt); opacity: 0.7; }
+.input { flex: 1; width: 0; min-width: 0; border: 0; background: transparent; padding: 0 var(--s-md); font-size: max(1rem, var(--fs-body)); color: var(--c-text); border-radius: var(--r-sm); }
+.input:focus-visible { box-shadow: none; }
+.input::placeholder { color: var(--c-text-muted); opacity: 1; }
+.textarea { padding: var(--s-md); resize: vertical; line-height: 1.5; min-height: 5rem; }
+.affix { display: grid; place-items: center; padding-inline-start: var(--s-md); color: var(--c-text-muted); font-size: var(--fs-label); font-weight: 500; }
+.trailing { display: grid; place-items: center; padding-inline-end: 2px; }
+.amount .affix { letter-spacing: 0.04em; }
+.amountInput { font-family: var(--font-figure); font-size: var(--fs-lead); font-weight: 600; font-variant-numeric: tabular-nums lining-nums; padding-inline-start: var(--s-sm); }
+.selectWrap { position: relative; }
+.select { appearance: none; padding-inline-end: 2.5rem; cursor: pointer; }
+.selectWrap::after { content: ''; position: absolute; inset-inline-end: 1rem; top: 50%; width: 0.5rem; height: 0.5rem; border-right: 2px solid var(--c-text-muted); border-bottom: 2px solid var(--c-text-muted); transform: translateY(-70%) rotate(45deg); pointer-events: none; }

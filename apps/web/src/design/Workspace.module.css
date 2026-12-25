@@ -1,0 +1,14 @@
+.ws { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--s-xl); align-items: start; }
+.list, .detail, .context { min-width: 0; }
+.back { margin-bottom: var(--s-md); } .sheetBtn { margin-bottom: var(--s-md); }
+.context { padding-top: var(--s-md); }
+@media (min-width: 64rem) {
+  .ws { gap: var(--s-xl); }
+  .ws.hasList { grid-template-columns: minmax(16rem, var(--ws-list, 21rem)) minmax(0, 1fr); }
+  .ws.hasContext { grid-template-columns: minmax(0, 1fr) minmax(17rem, var(--ws-context, 21rem)); }
+  /* list | detail, with the context under the detail: two things to read across, never three. */
+  .ws.hasList.hasContext { grid-template-columns: minmax(16rem, var(--ws-list, 21rem)) minmax(0, 1fr); }
+  .ws.hasList > .list { grid-row: span 2; }
+  .ws.hasList.hasContext > .context { grid-column: 2; }
+  .ws.hasContext:not(.hasList) > .context { position: sticky; top: calc(var(--topbar-h) + var(--s-lg)); max-height: calc(100dvh - var(--topbar-h) - 2 * var(--s-lg)); overflow: auto; overscroll-behavior: contain; padding-top: 0; }
+}

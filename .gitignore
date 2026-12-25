@@ -1,0 +1,25 @@
+.DS_Store
+node_modules/
+dist/
+build/
+.dart_tool/
+.flutter-plugins*
+.idea/
+*.iml
+test-results/
+playwright-report/
+coverage/
+# bank-owned screenshots used only for the audit
+docs/research/current-look/
+# copies of the bank's logos gathered for the brand study
+docs/research/brand-assets/
+# local video work (not started)
+videos/
+*.log
+# environment and signing files
+.env
+.env.*
+local.properties
+*.keystore
+*.jks
+key.properties

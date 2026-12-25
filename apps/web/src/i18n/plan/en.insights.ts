@@ -1,0 +1,17 @@
+export const insightsEn = {
+  'pl.in.title': 'Spending insights', 'pl.in.lead': 'Where your money went, worked out from your own transactions. Nothing is estimated, and nothing leaves this page.', 'pl.in.crumb': 'Insights', 'pl.in.period': 'Period',
+  'pl.in.p.this': 'This month', 'pl.in.p.last': 'Last month', 'pl.in.p.three': 'Last 3 months', 'pl.in.p.all': 'All 6 months',
+  'pl.in.noEarlier': 'no earlier figure', 'pl.in.noChange': 'no change', 'pl.in.up': 'up {n}%', 'pl.in.down': 'down {n}%', 'pl.in.fromTo': '{a} to {b}', 'pl.in.to': 'to {date}',
+  'pl.in.spent': 'Spent', 'pl.in.moneyIn': 'Money in', 'pl.in.category': 'Category', 'pl.in.share': 'Share', 'pl.in.payments': 'Payments', 'pl.in.before': 'Before', 'pl.in.merchant': 'Merchant or payee',
+  'pl.in.summaryFor': 'Summary for {p}', 'pl.in.kept': 'Kept', 'pl.in.compare': 'Spending is {change} on {a} to {b} ({amt}).', 'pl.in.chooseCompare': 'Choose a month or three months to compare with the period before it.',
+  'pl.in.monthly': 'Month by month', 'pl.in.none': 'No spending in this period.', 'pl.in.eachMonth': 'Spent each month, {p}', 'pl.in.chartCap': 'Amounts in LKR. A month still in progress is shown paler and covers days up to today only.',
+  'pl.in.tblMonth': 'Spending and money in by month', 'pl.in.byCat': 'By category', 'pl.in.byCatNote': 'Money moved between your own accounts, into pots and into term investments is not spending, so it is left out.',
+  'pl.in.onBefore': '{change} on the period before', 'pl.in.tblCat': 'Spending by category', 'pl.in.topMer': 'Top merchants and payees', 'pl.in.topMerNote': 'Financing instalments, fees and gifts are counted in the categories above, not here.',
+  'pl.in.nothing': 'Nothing to show for this period.', 'pl.in.giving': 'Giving in this period', 'pl.in.givingNote': 'Sadaqah, round-ups, purification and Zakat are shown apart and never added together.', 'pl.in.zakatPaid': 'Zakat paid in period',
+  'pl.in.lastZakat': 'Your last Zakat payment was {amt} on {date}, before this ledger begins.', 'pl.in.openZakat': 'Open Zakat', 'pl.in.openGive': 'Open Give', 'pl.in.how': 'How this is worked out', 'pl.in.counted': 'How this is counted',
+  'pl.in.r1': 'Only completed payments count. Pending and failed ones are left out until they settle.', 'pl.in.r2': 'Moves between your own accounts, pot top-ups and term placements are not spending.',
+  'pl.in.r3': 'Round-ups are counted as giving, not as part of the purchase.', 'pl.in.r4': 'The month in progress covers days up to {date}, and is compared with the same days of the month before.',
+  'pl.in.computed': 'Computed in your browser from the demo ledger of 24 Jun to 24 Dec 2026.',
+  'pl.in.cat.income': 'Income', 'pl.in.cat.groceries': 'Groceries', 'pl.in.cat.bills': 'Bills', 'pl.in.cat.health': 'Health', 'pl.in.cat.transport': 'Transport', 'pl.in.cat.education': 'Education', 'pl.in.cat.financing': 'Financing', 'pl.in.cat.giving': 'Giving',
+  'pl.in.cat.transfer': 'Transfer', 'pl.in.cat.dining': 'Dining', 'pl.in.cat.shopping': 'Shopping', 'pl.in.cat.cash': 'Cash', 'pl.in.cat.savings': 'Savings', 'pl.in.cat.fees': 'Fees', 'pl.in.cat.profit': 'Profit',
+} as const;

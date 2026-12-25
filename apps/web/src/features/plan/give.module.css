@@ -1,0 +1,9 @@
+.settings { display: grid; gap: var(--s-lg); max-width: 40rem; }
+.capRow { display: flex; gap: var(--s-sm); align-items: flex-start; flex-wrap: wrap; }
+.capRow > :first-child { flex: 1 1 12rem; min-width: 0; }
+.meter { display: grid; gap: var(--s-sm); max-width: 40rem; }
+.meterHead { display: flex; justify-content: space-between; gap: var(--s-md); flex-wrap: wrap; font-size: var(--fs-label); color: var(--c-text-muted); }
+.streak { font-size: var(--fs-label); padding: var(--s-sm) var(--s-md); background: var(--c-surface-alt); border-radius: var(--r-sm); max-width: 40rem; }
+.promise { display: grid; gap: var(--s-sm); padding-top: var(--s-md); border-top: 1px solid var(--c-border); font-size: var(--fs-label); }
+.promise h3 { font-size: var(--fs-lead); }
+.promise ul { display: grid; gap: var(--s-xs); color: var(--c-text-muted); padding-inline-start: 1.1em; list-style: disc; }

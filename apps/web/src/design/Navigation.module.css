@@ -1,0 +1,13 @@
+.crumbs ol { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s-xs); font-size: var(--fs-label); color: var(--c-text-muted); }
+.crumbs a { color: var(--c-text-muted); } .crumbs a:hover { color: var(--c-primary); }
+.crumbs [aria-current='page'] { color: var(--c-text); font-weight: 500; }
+.sep { display: grid; place-items: center; }
+.stepper { display: grid; gap: var(--s-sm); }
+.compact { display: none; font-size: var(--fs-label); color: var(--c-text-muted); } .compact b { color: var(--c-text); font-weight: 500; }
+.steps { display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; gap: var(--s-xs); }
+.step { display: grid; gap: var(--s-sm); font-size: var(--fs-label); color: var(--c-text-muted); }
+.seg { height: 4px; border-radius: 2px; background: var(--c-border); }
+.done .seg { background: var(--c-primary); opacity: 0.55; } .now .seg { background: var(--c-primary); }
+.now { color: var(--c-text); font-weight: 500; }
+.num { font-family: var(--font-figure); font-weight: 600; margin-inline-end: 0.2em; }
+@media (max-width: 39.99rem) { .compact { display: block; } .stepLabel { display: none; } }

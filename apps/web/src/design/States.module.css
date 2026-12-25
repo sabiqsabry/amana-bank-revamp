@@ -1,0 +1,11 @@
+.empty { position: relative; overflow: hidden; display: flex; align-items: center; min-height: 11rem; padding: var(--s-xl) var(--s-xl); border-top: 1px solid var(--c-border); border-bottom: 1px solid var(--c-border); }
+.compact { min-height: 0; padding-block: var(--s-lg); }
+.emptyMark { position: absolute; inset-inline-end: -2rem; top: 50%; width: 14rem; height: 14rem; transform: translateY(-50%); }
+.emptyText { position: relative; max-width: 34rem; display: grid; gap: var(--s-sm); }
+.title { font-size: var(--fs-h3); }
+.body { color: var(--c-text-muted); max-width: var(--measure); }
+.action { margin-top: var(--s-sm); }
+.error { display: grid; gap: var(--s-sm); padding: var(--s-lg) var(--s-xl); border: 1px solid var(--c-error); border-inline-start-width: 4px; border-radius: var(--r-md); background: var(--c-error-soft); color: var(--c-text); justify-items: start; }
+.error .title { color: var(--c-text); }
+.error .body { color: var(--c-text); opacity: 0.85; }
+.offline { position: sticky; top: var(--topbar-h); z-index: 30; display: flex; align-items: center; gap: var(--s-sm); justify-content: center; padding: var(--s-sm) var(--gutter); background: var(--c-warning-soft); color: var(--c-warning); border-bottom: 1px solid var(--c-warning); font-size: var(--fs-label); font-weight: 500; text-align: center; }

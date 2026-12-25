@@ -1,0 +1,45 @@
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; scroll-padding-top: calc(var(--topbar-h) + 1rem); }
+body {
+  margin: 0; background: var(--c-bg); color: var(--c-text);
+  font-family: var(--font-ui); font-size: var(--fs-body); line-height: var(--lh-body);
+  font-variant-numeric: tabular-nums lining-nums; font-feature-settings: 'lnum' 1;
+  -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility;
+  min-height: 100dvh; overflow-wrap: break-word;
+}
+h1, h2, h3, h4, p, figure, ul, ol, dl, dd { margin: 0; }
+ul, ol { padding: 0; list-style: none; }
+h1, h2, h3, h4 { font-family: var(--font-display); font-weight: 600; line-height: 1.2; letter-spacing: -0.015em; text-wrap: balance; }
+:lang(si) h1, :lang(si) h2, :lang(si) h3, :lang(ta) h1, :lang(ta) h2, :lang(ta) h3 { line-height: 1.45; letter-spacing: 0; }
+h1 { font-size: var(--fs-h1); } h2 { font-size: var(--fs-h2); } h3 { font-size: var(--fs-h3); }
+p { text-wrap: pretty; }
+a { color: var(--c-primary); text-underline-offset: 0.18em; text-decoration-thickness: 1px; }
+a:hover { text-decoration-thickness: 2px; }
+button, input, select, textarea { font: inherit; color: inherit; }
+button { cursor: pointer; }
+img, svg { display: block; max-width: 100%; }
+/* Native feel on touch (emilkowalski/skills, mobile-native): no grey tap flash, no 300ms delay. */
+html { -webkit-tap-highlight-color: transparent; }
+a, button, label, input, select, summary { touch-action: manipulation; }
+hr { border: 0; border-top: 1px solid var(--c-border); margin: 0; }
+table { border-collapse: collapse; }
+:focus { outline: none; }
+:focus-visible { outline: none; box-shadow: var(--ring); border-radius: var(--r-xs); }
+::selection { background: var(--c-primary-soft); color: var(--c-on-primary-soft); }
+[hidden] { display: none !important; }
+.sr-only { position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
+.mono { font-family: var(--font-mono); font-size: 0.875em; }
+.figure { font-family: var(--font-figure); font-feature-settings: 'tnum' 1, 'lnum' 1; font-variant-numeric: tabular-nums lining-nums; }
+.muted { color: var(--c-text-muted); }
+
+/* Motion: system defaults honour the OS setting AND the in-app switch. */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; scroll-behavior: auto !important; }
+}
+:root[data-reduce-motion='true'] *, :root[data-reduce-motion='true'] *::before, :root[data-reduce-motion='true'] *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; scroll-behavior: auto !important; }
+
+@media print {
+  :root { --c-bg: #fff; }
+  .no-print { display: none !important; }
+  body { background: #fff; color: #000; }
+}

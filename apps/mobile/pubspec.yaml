@@ -1,0 +1,54 @@
+name: amana_refresh
+description: "Amãna (concept): UNOFFICIAL redesign concept for Amãna Bank PLC. Demo data only. developed by novusian."
+publish_to: 'none'
+version: 0.1.0+1
+
+environment:
+  sdk: ^3.12.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_svg: ^2.6.0
+  shared_preferences: ^2.5.6
+  lucide_icons_flutter: ^4.0.5
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  integration_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  config:
+    enable-swift-package-manager: false
+  uses-material-design: true
+  assets:
+    - assets/shared/mock-data.json
+    - assets/shared/tokens.json
+    - assets/shared/brand/
+  fonts:
+    - family: IBMPlexSans
+      fonts:
+        - asset: assets/shared/fonts/ttf/IBMPlexSans-Regular.ttf
+          weight: 400
+        - asset: assets/shared/fonts/ttf/IBMPlexSans-Medium.ttf
+          weight: 500
+        - asset: assets/shared/fonts/ttf/IBMPlexSans-SemiBold.ttf
+          weight: 600
+    - family: IBMPlexMono
+      fonts:
+        - asset: assets/shared/fonts/ttf/IBMPlexMono-Regular.ttf
+    - family: NotoSansSinhala
+      fonts:
+        - asset: assets/shared/fonts/ttf/NotoSansSinhala-Regular.ttf
+          weight: 400
+        - asset: assets/shared/fonts/ttf/NotoSansSinhala-SemiBold.ttf
+          weight: 600
+    - family: NotoSansTamil
+      fonts:
+        - asset: assets/shared/fonts/ttf/NotoSansTamil-Regular.ttf
+          weight: 400
+        - asset: assets/shared/fonts/ttf/NotoSansTamil-SemiBold.ttf
+          weight: 600

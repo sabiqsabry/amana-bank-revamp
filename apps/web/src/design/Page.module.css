@@ -1,0 +1,23 @@
+.header { display: grid; gap: var(--s-md); padding-block: var(--s-xxl) var(--s-xl); }
+.row { display: flex; align-items: flex-end; justify-content: space-between; gap: var(--s-lg); flex-wrap: wrap; }
+.titles { display: grid; gap: var(--s-sm); min-width: 0; max-width: 46rem; }
+.title { font-size: var(--fs-h1); letter-spacing: -0.025em; }
+.title:focus, .title:focus-visible { outline: none; box-shadow: none; }
+.lead { font-size: var(--fs-body); color: var(--c-text-muted); max-width: var(--measure); }
+.meta { font-size: var(--fs-label); color: var(--c-text-muted); }
+.fine { font-size: var(--fs-caption); color: var(--c-text-muted); }
+.actions { display: flex; flex-wrap: wrap; gap: var(--s-sm); }
+.section { display: grid; gap: var(--s-xs); margin-bottom: var(--s-md); }
+.sectionRow { display: flex; align-items: center; justify-content: space-between; gap: var(--s-md); flex-wrap: wrap; }
+.sectionTitle { font-size: var(--fs-h3); }
+.sectionNote { font-size: var(--fs-label); color: var(--c-text-muted); max-width: var(--measure); }
+.sectionAction { font-size: var(--fs-label); font-weight: 600; }
+.sectionAction a { text-decoration: none; }
+.sectionAction a:hover { text-decoration: underline; text-underline-offset: 3px; }
+/* Whatever holds a section header IS a section: one surface, one radius, one padding, on every page.
+   (Astryx calls this a Section; doing it here means no page can drift from it.) */
+:has(> .section) { background: var(--c-surface); border: 1px solid var(--c-border); border-radius: var(--r-group); padding: var(--s-xl); min-width: 0; align-content: start; }
+/* Never a card inside a card. */
+:has(> .section) :has(> .section) { background: transparent; border: 0; border-radius: 0; padding: 0; }
+@media (max-width: 39.99rem) { :has(> .section) { padding: var(--s-lg); } }
+@media (max-width: 39.99rem) { .title { font-size: calc(var(--fs-h1) * 0.8); } }

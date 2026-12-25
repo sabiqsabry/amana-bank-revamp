@@ -1,0 +1,10 @@
+/* Self-hosted, no CDN. IBM Plex Sans carries words and figures (it has tabular lining numerals). */
+@font-face { font-family: 'IBM Plex Sans'; font-weight: 400; font-style: normal; font-display: swap; src: url('../shared/fonts/woff2/IBMPlexSans-Regular.woff2') format('woff2'); }
+@font-face { font-family: 'IBM Plex Sans'; font-weight: 500; font-style: normal; font-display: swap; src: url('../shared/fonts/woff2/IBMPlexSans-Medium.woff2') format('woff2'); }
+@font-face { font-family: 'IBM Plex Sans'; font-weight: 600; font-style: normal; font-display: swap; src: url('../shared/fonts/woff2/IBMPlexSans-SemiBold.woff2') format('woff2'); }
+@font-face { font-family: 'IBM Plex Mono'; font-weight: 400; font-style: normal; font-display: swap; src: url('../shared/fonts/woff2/IBMPlexMono-Regular.woff2') format('woff2'); }
+/* Sinhala and Tamil load only when a page actually contains those characters (unicode-range). */
+@font-face { font-family: 'Noto Sans Sinhala'; font-weight: 400; font-style: normal; font-display: swap; unicode-range: U+0D80-0DFF, U+200C-200D, U+0964-0965; src: url('../shared/fonts/woff2/NotoSansSinhala-Regular.woff2') format('woff2'); }
+@font-face { font-family: 'Noto Sans Sinhala'; font-weight: 600; font-style: normal; font-display: swap; unicode-range: U+0D80-0DFF, U+200C-200D, U+0964-0965; src: url('../shared/fonts/woff2/NotoSansSinhala-SemiBold.woff2') format('woff2'); }
+@font-face { font-family: 'Noto Sans Tamil'; font-weight: 400; font-style: normal; font-display: swap; unicode-range: U+0B80-0BFF, U+200C-200D, U+25CC; src: url('../shared/fonts/woff2/NotoSansTamil-Regular.woff2') format('woff2'); }
+@font-face { font-family: 'Noto Sans Tamil'; font-weight: 600; font-style: normal; font-display: swap; unicode-range: U+0B80-0BFF, U+200C-200D, U+25CC; src: url('../shared/fonts/woff2/NotoSansTamil-SemiBold.woff2') format('woff2'); }

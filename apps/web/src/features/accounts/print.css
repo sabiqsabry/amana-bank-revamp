@@ -1,0 +1,14 @@
+/* Print: show only the element marked data-print-area (receipt, statement, certificate, letter) and its ancestors. */
+@media print {
+  @page { margin: 16mm; }
+  html, body { background: #fff !important; color: #000 !important; }
+  body *:not(:has([data-print-area])):not([data-print-area]):not([data-print-area] *) { display: none !important; }
+  body *:has([data-print-area]) { position: static !important; overflow: visible !important; padding: 0 !important; margin: 0 !important; height: auto !important; max-height: none !important; min-height: 0 !important; width: auto !important; max-width: none !important; display: block !important; border: 0 !important; box-shadow: none !important; background: none !important; }
+  [data-print-area] { color: #000 !important; background: #fff !important; border: 0 !important; box-shadow: none !important; width: 100% !important; max-width: none !important; margin: 0 !important; padding: 0 !important; --c-text: #000; --c-text-muted: #444; --c-border: #bbb; --c-surface: #fff; --c-surface-alt: #f2f2f2; --c-primary: #4a1f6b; --c-credit: #004030; --c-bg: #fff; }
+  [data-print-area] a { color: inherit; text-decoration: none; }
+  [data-print-area] .no-print, .no-print { display: none !important; }
+  [data-print-area] details > :not(summary) { display: block !important; }
+  [data-print-area] tr, [data-print-area] li { break-inside: avoid; }
+  /* A collapsed disclosure that loads on demand prints as a lone heading; leave it out unless the reader opened it. */
+  [data-print-area] section:has(> h3 > button[aria-expanded='false']) { display: none !important; }
+}

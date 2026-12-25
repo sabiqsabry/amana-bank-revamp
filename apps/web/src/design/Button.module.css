@@ -1,0 +1,30 @@
+.btn {
+  position: relative; display: inline-flex; align-items: center; justify-content: center;
+  min-height: var(--hit); padding: 0 var(--s-lg); border-radius: var(--r-pill); border: 1px solid transparent;
+  font-family: var(--font-ui); font-weight: 500; font-size: var(--fs-label); line-height: 1.2; text-decoration: none; white-space: nowrap; max-width: 100%;
+  transition: background-color var(--d-fast) var(--ease), border-color var(--d-fast) var(--ease), transform var(--d-press) var(--ease), color var(--d-fast) var(--ease);
+  -webkit-tap-highlight-color: transparent; user-select: none;
+}
+.btn:active:not(:disabled) { transform: scale(0.97); }
+.btn:disabled { cursor: not-allowed; opacity: 0.5; }
+.loading:disabled { opacity: 1; cursor: progress; }
+.content { display: inline-flex; align-items: center; gap: var(--s-sm); max-width: 100%; }
+@media (max-width: 30rem) { .btn { white-space: normal; text-align: center; padding-block: var(--s-sm); } }
+.loading .content { visibility: hidden; }
+.spinner { position: absolute; inset: 0; display: grid; place-items: center; }
+.spinner svg { animation: spin 900ms linear infinite; }
+@keyframes spin { to { transform: rotate(360deg); } }
+.sm { min-height: 2.25rem; padding: 0 var(--s-md); }
+.lg { min-height: 3rem; padding: 0 var(--s-xl); font-size: var(--fs-body); }
+.block { display: flex; width: 100%; }
+
+.primary { background: var(--c-primary); color: var(--c-on-primary); }
+.primary:hover:not(:disabled) { background: color-mix(in srgb, var(--c-primary) 86%, var(--c-ink)); }
+.secondary { background: var(--c-surface); color: var(--c-text); border-color: var(--c-border); }
+.secondary:hover:not(:disabled) { border-color: var(--c-control-border); background: var(--c-surface-alt); }
+.quiet { background: transparent; color: var(--c-primary); padding-inline: var(--s-md); }
+.quiet:hover:not(:disabled) { background: var(--c-primary-soft); }
+.destructive { background: var(--c-error); color: var(--c-bg); }
+.destructive:hover:not(:disabled) { background: color-mix(in srgb, var(--c-error) 86%, var(--c-ink)); }
+.btn:focus-visible { border-radius: var(--r-pill); }
+@media (forced-colors: active) { .btn { border-color: ButtonText; } }

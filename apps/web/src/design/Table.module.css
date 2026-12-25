@@ -1,0 +1,35 @@
+.scope { container-type: inline-size; container-name: tbl; min-width: 0; }
+.table { width: 100%; border-collapse: separate; border-spacing: 0; font-variant-numeric: tabular-nums lining-nums; }
+.th { padding: var(--s-sm) var(--s-md); text-align: start; font-size: var(--fs-caption); font-weight: 500; color: var(--c-text-muted); border-bottom: 1px solid var(--c-border); background: var(--c-surface); white-space: nowrap; }
+.sticky .th { position: sticky; top: var(--sticky-top, var(--topbar-h)); z-index: 2; }
+.td { padding: var(--s-lg) var(--s-md); border-bottom: 1px solid var(--c-border); vertical-align: top; }
+.table tbody tr:last-child .td { border-bottom: 0; }
+.compact .td { padding-block: var(--s-sm); }
+.end { text-align: end; }
+.tr { transition: background-color var(--d-fast) var(--ease); }
+.interactive { cursor: pointer; }
+.interactive:focus-visible { box-shadow: none; outline: 2px solid var(--c-focus); outline-offset: -2px; border-radius: 0; }
+@media (hover: hover) { .interactive:hover { background: var(--c-surface-alt); } }
+.selected, .selected:hover { background: var(--c-primary-soft); }
+.th:first-child, .td:first-child { padding-inline-start: var(--s-sm); }
+.th:last-child, .td:last-child { padding-inline-end: var(--s-sm); }
+
+@container tbl (max-width: 38rem) { .hide-md { display: none; } }
+@container tbl (max-width: 34rem) { .hide-sm, .hide-md { display: none; } }
+
+/* Stacked rows when the table itself is narrow */
+@container tbl (max-width: 30rem) {
+  .table, .table tbody { display: block; }
+  .table thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+  .tr { display: grid; grid-template-columns: 1fr auto; column-gap: var(--s-md); padding: var(--s-md) var(--s-sm); border-bottom: 1px solid var(--c-border); }
+  .td { display: contents; }
+  .td > * { grid-column: 1 / -1; }
+  .td { padding: 0; border: 0; }
+  .td[data-primary] { display: block; grid-column: 1 / -1; font-weight: 500; margin-bottom: var(--s-xs); }
+  .td:not([data-primary]) { display: flex; flex-wrap: wrap; grid-column: 1 / -1; justify-content: space-between; gap: var(--s-md); padding: 2px 0; text-align: end; align-items: baseline; }
+  .td:not([data-primary])::before { content: attr(data-label); color: var(--c-text-muted); font-size: var(--fs-caption); text-align: start; flex: none; }
+  .td > * { grid-column: auto; }
+  .hide-sm, .hide-md { display: flex; }
+  .td[data-label='']::before { display: none; }
+  .td[data-label=''] { justify-content: flex-end; }
+}

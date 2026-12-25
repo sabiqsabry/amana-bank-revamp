@@ -1,0 +1,17 @@
+/* Print: content only. No bars, no controls, links show their target, nothing breaks across a row. */
+@media print {
+  @page { margin: 16mm; }
+  :root, :root[data-theme='dark'] { --c-bg: #fff; --c-surface: #fff; --c-surface-alt: #f2f2f2; --c-text: #000; --c-text-muted: #333; --c-border: #bbb; --c-ink: #000; --c-muted: #333; --c-band: #fff; --c-on-band: #000; }
+  html { font-size: 11pt; }
+  body { background: #fff !important; color: #000 !important; }
+  .no-print, dialog { display: none !important; }
+  main { padding: 0 !important; }
+  a[href^='http']::after { content: ' (' attr(href) ')'; font-size: 0.85em; word-break: break-all; }
+  tr, li, details, figure, svg { break-inside: avoid; }
+  h1, h2, h3 { break-after: avoid; }
+  details > * { display: block !important; }
+  * { box-shadow: none !important; animation: none !important; transition: none !important; }
+}
+
+/* Long Tamil and Sinhala words must wrap rather than push the page wider (320 px, 130 % text). */
+h1, h2, h3, h4 { overflow-wrap: anywhere; }

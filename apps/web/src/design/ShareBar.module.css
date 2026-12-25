@@ -1,0 +1,16 @@
+.wrap { display: grid; gap: var(--s-xs); min-width: 0; }
+.track { position: relative; overflow: hidden; background: var(--c-share-bank); border-radius: var(--r-pill); box-shadow: inset 0 0 0 1px var(--c-border); }
+.sm { height: 0.5rem; } .md { height: 0.75rem; } .lg { height: 1.125rem; }
+.rosetteTrack { background: var(--c-surface-alt); }
+.you { position: absolute; inset-block: 0; inset-inline-start: 0; background: var(--c-share-customer); border-radius: var(--r-pill); box-shadow: 2px 0 0 var(--c-bg); transform-origin: left center; }
+:root[dir='rtl'] .you { transform-origin: right center; }
+.animate { animation: grow var(--d-settle) var(--ease) backwards; }
+@keyframes grow { from { transform: scaleX(0); } }
+.legend { display: flex; flex-wrap: wrap; gap: var(--s-xs) var(--s-md); font-size: var(--fs-caption); color: var(--c-text-muted); }
+.legend b { font-weight: 600; color: var(--c-text); font-variant-numeric: tabular-nums; }
+.legend span { display: inline-flex; align-items: center; gap: 0.4em; }
+.keyYou, .keyBank { width: 0.6rem; height: 0.6rem; border-radius: 50%; display: inline-block; flex: none; }
+.keyYou { background: var(--c-share-customer); }
+.keyBank { background: var(--c-share-bank); box-shadow: inset 0 0 0 1px var(--c-control-border); }
+.inline { flex-wrap: nowrap; }
+@media (forced-colors: active) { .you { background: Highlight; forced-color-adjust: none; } .track { border: 1px solid CanvasText; } }

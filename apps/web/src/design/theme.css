@@ -1,0 +1,49 @@
+/* Semantic layer over the generated tokens (virtual:tokens.css gives --c-*, --r-*, --s-*, --fs-*, --d-*, --ease).
+   Components use ONLY these variables: never a hex value. */
+:root {
+  --font-ui: 'IBM Plex Sans', 'Noto Sans Sinhala', 'Noto Sans Tamil', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  /* One family everywhere: hierarchy comes from size and weight, not from a second face. */
+  --font-display: var(--font-ui);
+  --font-figure: var(--font-ui);
+  --font-mono: 'IBM Plex Mono', ui-monospace, 'SF Mono', Menlo, monospace;
+
+  /* Roles */
+  --c-text: var(--c-ink);
+  --c-text-muted: var(--c-muted);
+  --c-border: var(--c-line);
+  --c-border-strong: var(--c-ink);
+  --c-control-border: var(--c-outline);          /* >= 3:1 on surface */
+  --c-focus: var(--c-primary);
+  --c-credit: var(--c-profit);
+  --c-band: var(--c-card);                       /* the plum field: top bar and hero */
+  --c-on-band: var(--c-on-card);
+  --c-share-customer: var(--c-primary);
+
+  --topbar-h: 4rem;
+  --c-share-bank: var(--c-surface-alt);
+  --c-scrim: rgb(19 11 28 / 0.55);
+
+  /* Elevation is declared once: floating layers only. Cards on the page have a hairline OR nothing. */
+  --shadow-float: 0 1px 2px rgb(31 20 41 / 0.08), 0 14px 32px -12px rgb(31 20 41 / 0.28);
+  --ring: 0 0 0 2px var(--c-bg), 0 0 0 4px var(--c-focus);
+
+  --measure: 62ch;
+  --page-max: 76rem;
+  --gutter: clamp(1rem, 3vw, 2.5rem);
+  --bottombar-h: 4rem;
+  --hit: 2.75rem; /* 44px minimum target */
+  --r-group: var(--r-lg);                        /* every grouped section on a page */
+
+  --lh-body: 1.5;
+  --ease-out: var(--ease);
+  --ease-in-out: cubic-bezier(0.77, 0, 0.175, 1);
+}
+:root[data-theme='dark'] {
+  --c-share-bank: var(--c-line);
+  --c-scrim: rgb(0 0 0 / 0.6);
+  --shadow-float: 0 0 0 1px var(--c-line), 0 18px 40px -12px rgb(0 0 0 / 0.6);
+  --ring: 0 0 0 2px var(--c-bg), 0 0 0 4px var(--c-focus);
+}
+:root[data-text-size='large'] { font-size: 112.5%; }
+:root[data-text-size='larger'] { font-size: 125%; }
+:root[lang='si'], :root[lang='ta'] { --lh-body: 1.7; }

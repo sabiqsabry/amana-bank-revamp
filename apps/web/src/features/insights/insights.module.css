@@ -1,0 +1,1 @@
+.rules { display: grid; gap: var(--s-sm); padding-inline-start: 1.1em; list-style: disc; font-size: var(--fs-label); color: var(--c-text-muted); }

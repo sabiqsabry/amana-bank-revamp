@@ -1,0 +1,22 @@
+.ramadan { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: var(--s-xl); align-items: center; padding: var(--s-lg) 0; margin-bottom: var(--s-xxl); border-block: 1px solid var(--c-border); }
+.ramNo { display: grid; justify-items: center; line-height: 1; min-width: 4.5rem; }
+.ramNo span { font-family: var(--font-figure); font-size: 3rem; font-weight: 500; color: var(--c-primary); font-variant-numeric: tabular-nums; }
+.ramNo small { font-size: var(--fs-caption); color: var(--c-text-muted); margin-top: 4px; }
+.ramTitle { font-size: var(--fs-h3); margin-bottom: var(--s-xs); }
+.list { display: grid; border-top: 1px solid var(--c-border); }
+.item { display: grid; gap: var(--s-sm); padding: var(--s-xl) var(--s-xs); border-bottom: 1px solid var(--c-border); }
+.itemHead { display: flex; flex-wrap: wrap; align-items: baseline; gap: var(--s-xs) var(--s-md); }
+.name { font-size: var(--fs-h3); }
+.name a { color: var(--c-text); text-decoration: none; }
+.name a:hover { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 0.2em; }
+.chips { display: inline-flex; gap: var(--s-xs); }
+.bal { margin-inline-start: auto; }
+.nums { display: flex; flex-wrap: wrap; gap: var(--s-xs) var(--s-lg); font-size: var(--fs-label); color: var(--c-text-muted); }
+.nums b { color: var(--c-text); font-weight: 600; }
+.status { display: flex; flex-wrap: wrap; gap: var(--s-xs) var(--s-lg); font-size: var(--fs-label); font-weight: 600; }
+.moveGrid { display: grid; gap: var(--s-lg); }
+.dataTable { border-collapse: collapse; width: 100%; font-size: var(--fs-label); font-variant-numeric: tabular-nums; }
+.dataTable th, .dataTable td { padding: var(--s-xs) var(--s-md) var(--s-xs) 0; text-align: end; border-bottom: 1px solid var(--c-border); white-space: nowrap; }
+.dataTable th:first-child, .dataTable thead th { text-align: start; font-weight: 500; }
+.dataTable thead th { color: var(--c-text-muted); font-size: var(--fs-caption); }
+.dataTable thead th:not(:first-child) { text-align: end; }

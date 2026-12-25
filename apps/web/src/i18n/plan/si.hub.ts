@@ -1,0 +1,27 @@
+// Draft Sinhala for Plan and Insights. Plain banking register; Islamic-finance terms are transliterated as in shared/mock-data.json. Needs native review.
+import type { StringKey } from '../en';
+export const siHub: Partial<Record<StringKey, string>> = {
+  "pl.plan": "සැලසුම", "pl.you": "ඔබ", "pl.amana": "අමාන", "pl.none": "නැත", "pl.on": "සක්‍රියයි", "pl.off": "අක්‍රියයි", "pl.paused": "විරාමයෙන්", "pl.optional": "විකල්පයි", "pl.today": "අද",
+  "pl.fee": "ගාස්තුව", "pl.from": "ගෙවන ගිණුම", "pl.to": "ලබන්නා", "pl.amount": "මුදල", "pl.arrives": "ලැබෙන වේලාව", "pl.total": "මුළු මුදල", "pl.date": "දිනය", "pl.no": "අංකය", "pl.state": "තත්ත්වය", "pl.kind": "වර්ගය",
+  "pl.rail": "ගෙවුම් මාර්ගය", "pl.balanceAfter": "පසු ශේෂය", "pl.heldAs": "තබා ඇත්තේ", "pl.payFrom": "ගෙවන ගිණුම", "pl.viewReceipt": "රිසිට්පත බලන්න", "pl.receipt": "රිසිට්පත", "pl.reset": "යළි සකසන්න", "pl.demo": "නිදර්ශන",
+  "pl.theContract": "ගිවිසුම", "pl.contractFacts": "ගිවිසුම් තොරතුරු", "pl.asset": "වත්කම", "pl.supplier": "සැපයුම්කරු", "pl.started": "ආරම්භය", "pl.term": "කාලය", "pl.dueDay": "නියමිත දිනය", "pl.dueDayVal": "සෑම මාසයකම {n} වැනි දින",
+  "pl.roundUp": "වටකිරීම", "pl.ramadan": "රමළාන්", "pl.onPlanLower": "සැලසුමට අනුව", "pl.hijriNote": "හිජ්රි දිනයන් ආසන්න වශයෙනි; සඳ දැකීම අනුව එක් දිනකින් වෙනස් විය හැක.",
+  "pl.basis.gold": "රන්", "pl.basis.silver": "රිදී", "pl.basisNisab": "{basis} නිසාබ්", "pl.c.murabaha": "මුරාබහා", "pl.c.ijara": "ඉජාරා", "pl.c.musharaka": "අඩුවන මුශාරකා", "pl.c.mudaraba": "මුදරබා",
+  "pl.paidOf": "{b} න් {a} ක් ගෙවා ඇත", "pl.rentalsPaidOf": "කුලී වාරික {b} න් {a} ක් ගෙවා ඇත", "pl.nMonth": "මාස {n}", "pl.nMonths": "මාස {n}", "pl.nDay": "දින {n}", "pl.nDays": "දින {n}",
+  "pl.ratio.desc": "ලාභ බෙදාගැනීමේ අනුපාතය", "pl.ratio.descDemo": "මෙම කාලය සඳහා ලාභ බෙදාගැනීමේ අනුපාතය (නිදර්ශන)", "pl.inv.none": "තවම කාලීන ආයෝජන නැත", "pl.illustrative": "නිදර්ශනාත්මකයි. ෂරීආ තීන්දුවක් නොවේ.",
+  "pl.state.paid": "ගෙවා ඇත", "pl.state.due": "ගෙවිය යුතුයි", "pl.state.overdue": "කල් පසුවී ඇත", "pl.state.upcoming": "ඉදිරියට ඇත",
+  "pl.ch.legend": "සටහන", "pl.ch.table": "අගයන් වගුවක් ලෙස පෙන්වන්න",
+  "pl.split.alt": "{label}: {a} {ap}%, {b} {bp}%",
+  "pl.room.zakat": "සකාත්", "pl.room.give": "පරිත්‍යාග", "pl.room.pots": "පෝච්චි", "pl.room.investments": "ආයෝජන", "pl.room.financing": "මූල්‍යකරණය",
+  "pl.flow.review": "සමාලෝචනය", "pl.flow.authorise": "අනුමත කිරීම", "pl.flow.result": "ප්‍රතිඵලය", "pl.flow.reference": "යොමුව",
+  "pl.flow.sent": "{what} යවන ලදී", "pl.flow.failed": "{what} සම්පූර්ණ නොවීය", "pl.flow.unconfirmed": "{what} තවම තහවුරු වී නැත",
+  "pl.hub.title": "සැලසුම", "pl.hub.lead": "ඔබ තබාගන්නා, පරිත්‍යාග කරන, වර්ධනය කරන සහ ණයට ගන්නා මුදල් සඳහා කාමර පහක්. සෑම එකකම එය තබා ඇත්තේ කුමක් යටතේදැයි පෙන්වයි; ඔබ නොකියා කිසිවක් ගමන් නොකරයි.", "pl.hub.rooms": "සැලසුම් කාමර",
+  "pl.hub.when": "ආසන්න වශයෙන් {date}, දින {n} කින්",
+  "pl.hub.zakat.desc": "ඔබ ගෙවිය යුතු දේ ගණනය කර, ගණනය කළ ආකාරය බලා, ඉන්පසු කාට දෙනවාදැයි තීරණය කරන්න.", "pl.hub.zakat.date": "සකාත් දිනය", "pl.hub.zakat.lastPaid": "අවසන් ගෙවීම", "pl.hub.zakat.on": "{date} දින", "pl.hub.zakat.nisab": "නිසාබ් ({basis})", "pl.hub.zakat.priceDate": "මිල දිනය {date}",
+  "pl.hub.give.desc": "සදකා, වටකිරීම් සහ පවිත්‍රකරණය, වෙන වෙනම කරුණු තුනක් ලෙස තබා ඇත.", "pl.hub.give.month": "මෙම මාසය", "pl.hub.give.step": "ඊළඟ {step} දක්වා, මසකට උපරිම {cap}", "pl.hub.give.since": "ජූනි සිට දුන් මුදල",
+  "pl.hub.pots.desc": "හජ්, ඊද් සහ හදිසි අවස්ථා සඳහා ඔබේ ඉතුරුම් තුළ වෙන් කළ මුදල්.", "pl.hub.pots.hold": "පෝච්චි {n} හි ඇති මුදල", "pl.hub.pots.ahead": "සැලසුමට වඩා {amt} ඉදිරියෙන්", "pl.hub.pots.behind": "සැලසුමට වඩා {amt} පසුපසින්",
+  "pl.hub.inv.desc": "මුදරබා යටතේ තබා ඇති කාලීන ආයෝජන. ලාභය අනුපාතයකට බෙදා ප්‍රකාශ කෙරේ; කිසිවිටෙක පොරොන්දු නොවේ.", "pl.hub.inv.open": "මෙම කාමරයෙන් එකක් විවෘත කරන්න.", "pl.hub.inv.matures": "මාස {n}, {date} දින පරිණත වේ",
+  "pl.hub.fin.desc": "මුරාබහා, අඩුවන මුශාරකා සහ ඉජාරා, පිරිවැය, ආන්තිකය සහ කාට කුමක් අයිතිදැයි පූර්ණ වශයෙන් පෙන්වමින්.", "pl.hub.fin.overdue": "{n} ක් කල් පසුවී ඇත", "pl.hub.fin.home": "නිවාස මූල්‍යකරණය", "pl.hub.fin.youOwn": "ඔබ සතුව {pct}%", "pl.hub.fin.next": "ඊළඟ {date}",
+  "pl.hub.insightsNote": "මුදල් ගියේ කොතැනටදැයි සොයනවාද? {link} ඔබේම ගනුදෙනු කියවයි; මෙම කාමරවලට යාබදව ඇත.", "pl.hub.insightsLink": "වියදම් විග්‍රහය",
+  "pl.hub.coming": "ඉදිරියේදී", "pl.hub.daysOverdue": "දින {n} කින් කල් පසුවී ඇත", "pl.hub.inDays": "දින {n} කින්", "pl.hub.todayIs": "අද {hijri}.",
+};

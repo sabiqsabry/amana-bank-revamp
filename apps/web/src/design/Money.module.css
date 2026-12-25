@@ -1,0 +1,30 @@
+.money { display: inline-flex; align-items: baseline; gap: 0.35em; white-space: nowrap; font-variant-numeric: tabular-nums lining-nums; max-width: 100%; }
+.visual { display: inline-flex; align-items: baseline; gap: 0.28em; }
+/* A parent's `.x span { gap: … }` (legends, status lines) has higher specificity than a lone class and used to push the decimals away from the whole part
+   ("LKR 22,000 .00"). Re-assert the layout of every inner part at specificity 0,2,0 so no wrapper can reach inside. */
+.money .visual { display: inline-flex; align-items: baseline; gap: 0.28em; }
+.sign { font-weight: 500; margin-inline-end: -0.12em; }
+.cur { font-family: var(--font-ui); font-size: 0.5em; font-weight: 500; letter-spacing: 0.04em; color: var(--c-text-muted); }
+.money .num { display: inline-flex; align-items: baseline; gap: 0; }
+.money .whole, .money .frac, .money .cur, .money .sign { display: inline; gap: 0; }
+.whole { font-weight: inherit; }
+.frac { font-size: 0.62em; font-weight: 500; }
+.serif { font-family: var(--font-figure); font-weight: 600; font-feature-settings: 'tnum' 1, 'lnum' 1; letter-spacing: -0.01em; }
+.balance { font-size: var(--fs-balance); line-height: 1.05; }
+.lead { font-size: var(--fs-h3); line-height: 1.2; }
+.body { font-size: inherit; font-weight: 500; }
+.body .cur { font-size: 0.78em; }
+.body .frac { font-size: 1em; opacity: 1; }
+.small { font-size: var(--fs-label); font-weight: 500; }
+.small .cur { font-size: 0.85em; }
+.small .frac { font-size: 1em; opacity: 1; }
+.credit { color: var(--c-credit); }
+.muted { color: var(--c-text-muted); }
+.word { font-family: var(--font-ui); font-size: var(--fs-caption); font-weight: 500; letter-spacing: 0.02em; color: var(--c-text-muted); text-transform: lowercase; }
+.settle { animation: settle var(--d-settle) var(--ease) backwards; }
+.fade { animation: fade 120ms linear backwards; }
+@keyframes settle { from { transform: translateY(-6px); opacity: 0.6; } }
+@keyframes fade { from { opacity: 0; } }
+@media (max-width: 30rem) { .balance { font-size: calc(var(--fs-balance) * 0.78); } }
+/* 320-360 px at the larger text size: keep the headline figure inside the viewport (checked in the Sinhala e2e). */
+@media (max-width: 22.5rem) { .balance { font-size: calc(var(--fs-balance) * 0.66); } }

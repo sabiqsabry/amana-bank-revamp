@@ -1,0 +1,27 @@
+// Draft Tamil for Plan and Insights. Plain banking register; Islamic-finance terms are transliterated as in shared/mock-data.json. Needs native review.
+import type { StringKey } from '../en';
+export const taHub: Partial<Record<StringKey, string>> = {
+  "pl.plan": "திட்டம்", "pl.you": "நீங்கள்", "pl.amana": "அமானா", "pl.none": "இல்லை", "pl.on": "இயக்கத்தில்", "pl.off": "நிறுத்தம்", "pl.paused": "இடைநிறுத்தம்", "pl.optional": "விருப்பம்", "pl.today": "இன்று",
+  "pl.fee": "கட்டணம்", "pl.from": "செலுத்தும் கணக்கு", "pl.to": "பெறுபவர்", "pl.amount": "தொகை", "pl.arrives": "சென்றடையும் நேரம்", "pl.total": "மொத்தம்", "pl.date": "தேதி", "pl.no": "எண்", "pl.state": "நிலை", "pl.kind": "வகை",
+  "pl.rail": "செலுத்தும் வழி", "pl.balanceAfter": "பிறகு இருப்பு", "pl.heldAs": "வைக்கப்பட்டுள்ள வகை", "pl.payFrom": "செலுத்தும் கணக்கு", "pl.viewReceipt": "ரசீதைக் காண்க", "pl.receipt": "ரசீது", "pl.reset": "மீட்டமை", "pl.demo": "மாதிரி",
+  "pl.theContract": "ஒப்பந்தம்", "pl.contractFacts": "ஒப்பந்த விவரங்கள்", "pl.asset": "சொத்து", "pl.supplier": "வழங்குநர்", "pl.started": "தொடக்கம்", "pl.term": "காலம்", "pl.dueDay": "செலுத்த வேண்டிய நாள்", "pl.dueDayVal": "ஒவ்வொரு மாதமும் {n} ஆம் தேதி",
+  "pl.roundUp": "முழுத் தொகையாக்கல்", "pl.ramadan": "ரமலான்", "pl.onPlanLower": "திட்டப்படி உள்ளது", "pl.hijriNote": "ஹிஜ்ரி தேதிகள் தோராயமானவை; பிறை பார்ப்பதைப் பொறுத்து ஒரு நாள் மாறலாம்.",
+  "pl.basis.gold": "தங்கம்", "pl.basis.silver": "வெள்ளி", "pl.basisNisab": "{basis} நிசாப்", "pl.c.murabaha": "முராபஹா", "pl.c.ijara": "இஜாரா", "pl.c.musharaka": "குறைந்துசெல்லும் முசாரகா", "pl.c.mudaraba": "முதாரபா",
+  "pl.paidOf": "{b} இல் {a} செலுத்தப்பட்டது", "pl.rentalsPaidOf": "{b} வாடகைத் தவணைகளில் {a} செலுத்தப்பட்டது", "pl.nMonth": "{n} மாதம்", "pl.nMonths": "{n} மாதங்கள்", "pl.nDay": "{n} நாள்", "pl.nDays": "{n} நாட்கள்",
+  "pl.ratio.desc": "இலாபப் பகிர்வு விகிதம்", "pl.ratio.descDemo": "இந்தக் காலத்துக்கான இலாபப் பகிர்வு விகிதம் (மாதிரி)", "pl.inv.none": "காலவரை முதலீடுகள் இன்னும் இல்லை", "pl.illustrative": "விளக்கத்துக்கு மட்டும். ஷரீஆ தீர்ப்பு அல்ல.",
+  "pl.state.paid": "செலுத்தப்பட்டது", "pl.state.due": "செலுத்த வேண்டியது", "pl.state.overdue": "தாமதமானது", "pl.state.upcoming": "வரவிருப்பது",
+  "pl.ch.legend": "குறிவிளக்கம்", "pl.ch.table": "எண்களை அட்டவணையாகக் காட்டு",
+  "pl.split.alt": "{label}: {a} {ap}%, {b} {bp}%",
+  "pl.room.zakat": "ஸகாத்", "pl.room.give": "தானம்", "pl.room.pots": "சேமிப்புக் கலன்கள்", "pl.room.investments": "முதலீடுகள்", "pl.room.financing": "நிதியுதவி",
+  "pl.flow.review": "சரிபார்ப்பு", "pl.flow.authorise": "அங்கீகாரம்", "pl.flow.result": "முடிவு", "pl.flow.reference": "குறிப்பெண்",
+  "pl.flow.sent": "{what} அனுப்பப்பட்டது", "pl.flow.failed": "{what} நிறைவடையவில்லை", "pl.flow.unconfirmed": "{what} இன்னும் உறுதிப்படுத்தப்படவில்லை",
+  "pl.hub.title": "திட்டம்", "pl.hub.lead": "நீங்கள் வைத்திருக்கும், தானம் செய்யும், வளர்க்கும், கடனாகப் பெறும் பணத்துக்கான ஐந்து பகுதிகள். ஒவ்வொன்றும் அது எந்த ஒப்பந்தத்தின் கீழ் உள்ளது என்பதைக் காட்டும்; நீங்கள் சொல்லாமல் எதுவும் நகராது.", "pl.hub.rooms": "திட்டப் பகுதிகள்",
+  "pl.hub.when": "சுமார் {date}, {n} நாட்களில்",
+  "pl.hub.zakat.desc": "நீங்கள் செலுத்த வேண்டியதைக் கணக்கிடுங்கள், கணக்கீட்டைப் பாருங்கள், பின்னர் யாருக்குக் கொடுப்பது என்று முடிவு செய்யுங்கள்.", "pl.hub.zakat.date": "ஸகாத் தேதி", "pl.hub.zakat.lastPaid": "கடைசியாகச் செலுத்தியது", "pl.hub.zakat.on": "{date} அன்று", "pl.hub.zakat.nisab": "நிசாப் ({basis})", "pl.hub.zakat.priceDate": "விலை தேதி {date}",
+  "pl.hub.give.desc": "ஸதகா, முழுத் தொகையாக்கல் மற்றும் தூய்மையாக்கல், மூன்றும் தனித்தனியாக வைக்கப்படுகின்றன.", "pl.hub.give.month": "இந்த மாதம்", "pl.hub.give.step": "அடுத்த {step} வரை, மாதத்துக்கு அதிகபட்சம் {cap}", "pl.hub.give.since": "ஜூன் முதல் வழங்கியது",
+  "pl.hub.pots.desc": "ஹஜ், ஈத் மற்றும் அவசரத் தேவைகளுக்காக உங்கள் சேமிப்பில் ஒதுக்கிய பணம்.", "pl.hub.pots.hold": "{n} கலன்களில் உள்ள தொகை", "pl.hub.pots.ahead": "திட்டத்தை விட {amt} முன்னதாக", "pl.hub.pots.behind": "திட்டத்தை விட {amt} பின்தங்கி",
+  "pl.hub.inv.desc": "முதாரபா அடிப்படையில் வைக்கப்படும் காலவரை முதலீடுகள். இலாபம் விகிதப்படி பகிரப்பட்டு அறிவிக்கப்படும்; ஒருபோதும் உறுதியளிக்கப்படாது.", "pl.hub.inv.open": "இந்தப் பகுதியிலிருந்து ஒன்றைத் தொடங்குங்கள்.", "pl.hub.inv.matures": "{n} மாதங்கள், {date} அன்று முதிர்வு",
+  "pl.hub.fin.desc": "முராபஹா, குறைந்துசெல்லும் முசாரகா மற்றும் இஜாரா; செலவு, இலாப விளிம்பு, யாருக்கு எது சொந்தம் என்பதை முழுமையாகக் காட்டுகிறது.", "pl.hub.fin.overdue": "{n} தாமதம்", "pl.hub.fin.home": "வீட்டு நிதியுதவி", "pl.hub.fin.youOwn": "நீங்கள் {pct}% உரிமையாளர்", "pl.hub.fin.next": "அடுத்தது {date}",
+  "pl.hub.insightsNote": "பணம் எங்கே சென்றது என்று தேடுகிறீர்களா? {link} உங்கள் சொந்தப் பரிவர்த்தனைகளைப் படிக்கும்; இந்தப் பகுதிகளுக்கு அருகில் உள்ளது.", "pl.hub.insightsLink": "செலவுப் பகுப்பாய்வு",
+  "pl.hub.coming": "வரவிருப்பவை", "pl.hub.daysOverdue": "{n} நாட்கள் தாமதம்", "pl.hub.inDays": "{n} நாட்களில்", "pl.hub.todayIs": "இன்று {hijri}.",
+};
